@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Course Payment - RED INDIA</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+<h1>RED INDIA</h1>
+<h2>Course Payment</h2>
+
+<p id="courseName">Loading Course...</p>
+<h2 id="courseAmount">₹0</h2>
+
+<p>Scan this QR Code using your UPI App</p>
+<div id="qrcode"></div>
+
+<a id="upiButton" class="btn">Pay Using UPI App</a>
+
+<hr>
+
+<h3>Submit Payment Reference</h3>
+<form id="referenceForm">
+<input id="reference"
+placeholder="UPI Transaction Reference ID"
+required minlength="8">
+<button type="submit">Submit Reference</button>
+</form>
+
+<p id="paymentMessage"></p>
+
+<p class="notice">
+Your payment will be verified before course access is activated.
+Never share your UPI PIN or OTP.
+</p>
+
+</div>
+
+<script type="module" src="js/payment.js"></script>
+</body>
+</html>
