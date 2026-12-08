@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Courses - RED INDIA</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+<h1>RED INDIA COURSES</h1>
+<p>Choose Your Learning Path</p>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="dashboard.html">Dashboard</a>
+<a href="login.html">Login</a>
+</nav>
+
+<main class="container wide">
+<h2>Our Online Courses</h2>
+
+<div class="course">
+<h3>HTML & CSS</h3>
+<p>Learn Website Development</p>
+<h2>₹199</h2>
+<button onclick="buy('HTML & CSS',199)">Enroll Now</button>
+</div>
+
+<div class="course">
+<h3>C++ Programming</h3>
+<p>Learn Basic Programming</p>
+<h2>₹299</h2>
+<button onclick="buy('C++ Programming',299)">Enroll Now</button>
+</div>
+
+<div class="course">
+<h3>Computer Fundamentals</h3>
+<p>Learn Computer Basics</p>
+<h2>₹149</h2>
+<button onclick="buy('Computer Fundamentals',149)">Enroll Now</button>
+</div>
+
+</main>
+
+<script>
+function buy(course, amount) {
+  const params = new URLSearchParams({
+    course: course,
+    amount: amount
+  });
+
+  location.href = "payment.html?" + params.toString();
+}
+</script>
+
+</body>
+</html>
