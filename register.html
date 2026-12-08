@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Register - RED INDIA</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+<h1>RED INDIA</h1>
+<h2>Create Student Account</h2>
+
+<form id="registerForm">
+<input type="text" id="name"
+placeholder="Full Name" required>
+
+<input type="email" id="email"
+placeholder="Email Address" required>
+
+<input type="password" id="password"
+placeholder="Create Password" minlength="8" required>
+
+<button type="submit">Register Now</button>
+</form>
+
+<p id="message"></p>
+<a href="login.html">Already have an account? Login</a>
+</div>
+
+<script type="module" src="js/auth.js"></script>
+</body>
+</html>
